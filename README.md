@@ -1,197 +1,222 @@
 # 🐾 Pet Care Assistant
+### Smart Pet Care Management Platform
 
-### Smart Pet Care Management & AI-Powered Assistance Platform
-
-\<p align="center">
-&#x20; \<strong>A complete full-stack web application designed to help pet owners manage their pets' daily care, health records, reminders and pet-care information.\</strong>
-\</p>
+<p align="center">
+  A full-stack web application that helps pet owners organize their pets' daily care, health records, profiles and important reminders.
+</p>
 
 ---
 
-## 📌 Project Overview
+## 📌 About the Project
 
-**Pet Care Assistant** is a full-stack web application developed to make pet care easier, smarter and more organized.
+**Pet Care Assistant** is a web-based pet-care management platform designed to make everyday pet care easier and more organized.
 
-The platform allows pet owners to create personal accounts, manage multiple pets, maintain health records, schedule important reminders and receive AI-powered general pet-care guidance.
+Users can create personal accounts, manage multiple pets, maintain health records, upload pet photos and schedule important care reminders.
 
-The application uses **HTML, CSS, JavaScript, Node.js, Express.js, Supabase and the Groq API** to provide an integrated pet-care management experience.
+The application uses a cloud database to store user information securely and provides an easy-to-use interface for managing pet-care activities.
+
+---
 
 ## 🌐 Website Screenshots
 
-Add your actual website screenshots inside the `screenshots` folder.
+The following screenshots demonstrate the main pages and functionality of the application.
 
 ### 1. Homepage
 
-The homepage introduces Pet Care Assistant and provides navigation to the main services.
+The homepage introduces the Pet Care Assistant platform and provides navigation to its main features.
+
+<img width="938" height="497" alt="image" src="https://github.com/user-attachments/assets/a437e2f0-92ae-4e48-84a4-64d0b282a9d6" />
 
 
+### 2. Sign Up Page
 
-### 2. User Registration
+New users can create personal accounts using their name, email address and password.
 
-Users can create their own accounts using their name, email and password.
+<img width="374" height="387" alt="image" src="https://github.com/user-attachments/assets/29e3dadc-b16c-43ec-95a6-806256fae226" />
 
 
+### 3. Login Page
 
-### 3. User Login
-
-Registered users can securely log in to access their personal pet-care information.
-
+Registered users can securely log in and access their personal pet-care information.
 
 
 ### 4. Dashboard
 
-The dashboard provides an overview of the user's pet-care activities.
+The dashboard provides an overview of the user's pet-care activities and information.
 
+<img width="925" height="459" alt="image" src="https://github.com/user-attachments/assets/f6a742d8-e4c1-4255-82cb-920ed8a575f3" />
 
 
 ### 5. Pet Management
 
-Users can add and manage their pets' information, including pet names, breeds and photos.
+Users can add and manage their pets, including their names, breeds and photos.
 
-
+![Pet Management](screenshots/pets.png)
 
 ### 6. Health Records
 
-Users can maintain health-related records for their pets.
+Users can maintain and organize important health information for their pets.
 
+<img width="948" height="493" alt="image" src="https://github.com/user-attachments/assets/85898680-15c5-4635-af21-ea2eefe7037e" />
 
 
 ### 7. Reminders
 
-Users can organize important pet-care activities, such as feeding schedules and vaccination reminders.
+Users can organize important activities, including feeding schedules and vaccination reminders.
+
+![Reminders](screenshots/reminders.png)
+
+### 8. Pet Care Guide
+
+The guide provides general educational information to help pet owners understand everyday pet-care needs.
+
+![Pet Care Guide]<img width="929" height="490" alt="image" src="https://github.com/user-attachments/assets/3a402d6e-1a5e-401c-b2da-525fe90c7fc6" />
 
 
+### 9. Services
 
-### 8. AI Pet Care Assistant
+The services page presents the pet-care features available through the platform.
 
-Users can ask pet-care questions and receive general educational guidance through the AI integration.
-
+<img width="930" height="496" alt="image" src="https://github.com/user-attachments/assets/b5c24587-4604-4661-bc8e-2de8c52fe49c" />
 
 
 ---
 
-## ✨ Key Features
+## ✨ Main Features
 
 ### 👤 User Authentication
-
-- User registration and login.
-- Email and password authentication.
+- New user registration.
+- Secure email and password login.
 - Individual user accounts.
-- Personal data access.
+- Personal account access.
 
 ### 🐶 Pet Management
-
 - Add multiple pets.
-- Maintain pet details.
+- Store pet names and breed information.
 - Upload pet photos.
-- Manage individual pet information.
+- Manage pet profiles.
 
 ### 🩺 Health Management
-
 - Maintain pet health records.
-- Organize health information.
-- Keep important pet-care details accessible.
+- Organize important health information.
+- Keep pet-care details accessible.
 
-### ⏰ Smart Reminders
-
+### ⏰ Reminder Management
 - Create pet-care reminders.
-- Organize feeding and vaccination schedules.
+- Organize feeding schedules.
+- Track vaccination reminders.
 - Manage important activities.
 
-### 🤖 AI Pet Care Assistant
-
-- Ask general pet-care questions.
-- Receive AI-generated educational guidance.
-- Backend integration with the Groq API.
-- Protected API endpoint.
+### 📚 Pet Care Guide
+- General educational pet-care information.
+- Helpful care guidance.
+- Information for responsible pet ownership.
 
 ### ☁️ Cloud Database
-
 - Supabase PostgreSQL database.
-- User-specific data storage.
-- Row Level Security (RLS).
+- Cloud-based data storage.
+- User-specific data access.
 - Supabase Storage for pet photos.
 
 ---
 
 ## 🛠️ Technologies Used
 
-| Technology       | Purpose                       |
-| ---------------- | ----------------------------- |
-| HTML5            | Website structure             |
-| CSS3             | Styling and responsive design |
-| JavaScript       | Frontend functionality        |
-| Node.js          | Backend runtime               |
-| Express.js       | Backend API                   |
-| Supabase         | Database and authentication   |
-| PostgreSQL       | Relational database           |
-| Supabase Storage | Pet photo storage             |
-| Groq API         | AI-powered pet-care guidance  |
-| Git & GitHub     | Version control               |
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Frontend functionality |
+| Node.js | Backend runtime |
+| Express.js | Backend API |
+| Supabase | Authentication and database |
+| PostgreSQL | Relational database |
+| Supabase Storage | Pet photo storage |
+| Git | Version control |
+| GitHub | Source code hosting |
 
 ---
 
 ## 🏗️ System Architecture
 
 ```text
-                 USER
-                   |
-                   v
-          PET CARE ASSISTANT
-             FRONTEND
-          HTML, CSS, JavaScript
-                   |
-                   v
-             APPLICATION
-               BACKEND
-            Node.js + Express
-              /         \
-             /           \
-            v             v
-        SUPABASE        GROQ API
-            |               |
-            v               v
-       PostgreSQL       AI-Generated
-        Database        Guidance
-            |
-            v
-      Supabase Storage
-        Pet Photos
+                    USER
+                      |
+                      v
+              PET CARE ASSISTANT
+                   WEBSITE
+                      |
+                      v
+                  FRONTEND
+             HTML + CSS + JavaScript
+                      |
+                      v
+                   BACKEND
+                Node.js + Express
+                      |
+                      v
+                  SUPABASE
+                 /        \
+                /          \
+               v            v
+          PostgreSQL     Supabase
+           Database       Storage
+               |          Pet Photos
+               |
+               v
+        User Information
+        Pet Details
+        Health Records
+        Reminders
 ```
 
 ---
 
 ## 🗄️ Database Structure
 
-The application uses Supabase as its cloud database.
+The application uses **Supabase PostgreSQL** for cloud database management.
 
-The following tables are configured:
+The configured database tables include:
 
-| Table            | Description                           |
-| ---------------- | ------------------------------------- |
-| `profiles`       | Stores user profile information       |
-| `pets`           | Stores pet details                    |
-| `health_records` | Stores pet health records             |
-| `reminders`      | Stores pet-care reminders             |
-| `saved_advice`   | Stores saved AI advice                |
-| `user_data`      | Stores user-specific application data |
+| Table | Description |
+|---|---|
+| `profiles` | Stores user profile information |
+| `pets` | Stores pet details |
+| `health_records` | Stores pet health information |
+| `reminders` | Stores pet-care reminders |
+| `saved_advice` | Reserved table for saved advice |
+| `user_data` | Stores user-specific application data |
 
 ### Database Security
 
-- Row Level Security enabled.
+- Row Level Security (RLS) enabled.
 - User-specific database access.
 - Authentication-based access control.
-- Protected pet photo upload policies.
+- Pet photo storage policies.
+
+---
+
+## 🔐 Authentication and Data Security
+
+Supabase Authentication is used for user registration and login.
+
+The application is designed to provide:
+
+- Individual user accounts.
+- Email and password authentication.
+- Protected access to personal information.
+- User-specific database records.
+- Secure storage of application credentials.
 
 ---
 
 ## ⚙️ Installation and Setup
 
-Follow these steps to run the project locally.
+Follow these instructions to run the project locally.
 
 ### Prerequisites
 
-Install the following:
+Install:
 
 - Node.js
 - npm
@@ -211,7 +236,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 cd Pet-Care-Assistant
 ```
 
-Open the folder in Visual Studio Code.
+Open the project folder in Visual Studio Code.
 
 ### Step 3: Install Dependencies
 
@@ -223,20 +248,18 @@ npm install
 
 Create a `.env` file in the project root.
 
-Use the following configuration:
+Add the Supabase project configuration required by your backend:
 
 ```env
 SUPABASE_URL=your_supabase_project_url
 SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
-GROQ_API_KEY=your_groq_api_key
-GROQ_MODEL=llama-3.3-70b-versatile
 PORT=3000
 CLIENT_ORIGIN=http://localhost:5500,http://127.0.0.1:5500
 ```
 
-Replace the example values with your own credentials.
+Use your own Supabase project credentials.
 
-**Security:** Never upload `.env` or your private API keys to GitHub.
+Never upload your private `.env` file or secret keys to GitHub.
 
 ### Step 5: Start the Backend
 
@@ -244,32 +267,15 @@ Replace the example values with your own credentials.
 npm start
 ```
 
-The backend runs on:
-
-`http://localhost:3000`
+The backend runs on port 3000.
 
 ### Step 6: Start the Frontend
 
-Open `index.html` using the VS Code Live Server extension.
+Open `index.html` using the Visual Studio Code Live Server extension.
 
-The frontend normally runs on:
+The frontend normally runs at:
 
 `http://127.0.0.1:5500`
-
----
-
-## 🔐 Security
-
-The application includes:
-
-- Supabase authentication.
-- PostgreSQL Row Level Security.
-- Protected backend AI endpoint.
-- Environment-based API key configuration.
-- User-specific data access.
-- Secure handling of private API credentials.
-
-The Supabase publishable key may be used in frontend configuration. Never expose a Supabase secret or service-role key in browser code.
 
 ---
 
@@ -277,52 +283,63 @@ The Supabase publishable key may be used in frontend configuration. Never expose
 
 The following test scenarios can be used to evaluate the application:
 
-1. Create a new user account.
+1. Register a new user account.
 2. Log in using registered credentials.
-3. Add a pet profile.
+3. Add a new pet profile.
 4. Upload a pet photo.
-5. Create a health record.
-6. Schedule a reminder.
-7. Ask a question in the AI assistant.
+5. Add a health record.
+6. Create a pet-care reminder.
+7. Open the Pet Care Guide.
 8. Log out and log in again.
-9. Verify that personal data remains available.
-10. Verify that one user's private records are not accessible to another user.
+9. Verify that saved information remains available.
+10. Check that users cannot access another user's private records.
 
 ---
 
 ## 🚀 Future Enhancements
 
-- Mobile application support.
-- Veterinary appointment booking.
-- Pet vaccination tracking.
-- Advanced health analytics.
+- Veterinary appointment management.
+- Advanced vaccination tracking.
 - Pet activity tracking.
 - Push notifications.
+- Improved health-record organization.
+- Mobile application support.
 - Multiple language support.
-- More personalized pet-care recommendations.
 
 ---
 
-## ⚠️ Important Disclaimer
+## ⚠️ Disclaimer
 
-Pet Care Assistant provides general educational pet-care information. It is not a substitute for professional veterinary diagnosis, treatment or medical advice. Always consult a qualified veterinarian for medical concerns.
+Pet Care Assistant provides general educational pet-care information. It does not replace professional veterinary diagnosis, treatment or medical advice. Consult a qualified veterinarian for medical concerns.
 
 ---
 
 ## 👩‍💻 Project Information
 
 **Project Name:** Pet Care Assistant
+
 **Project Type:** Full-Stack Web Application
+
 **Frontend:** HTML, CSS, JavaScript
+
 **Backend:** Node.js, Express.js
+
 **Database:** Supabase PostgreSQL
-**AI Integration:** Groq API
+
+**Authentication:** Supabase Auth
+
+**Storage:** Supabase Storage
+
 **Version Control:** GitHub
 
 ---
 
 ## ❤️ Conclusion
 
-Pet Care Assistant brings essential pet-care management features together in one platform. By combining user authentication, cloud database management, pet health records, reminders and AI-powered educational assistance, the application aims to make everyday pet care more convenient and organized.
+Pet Care Assistant brings important pet-care management features together in one platform. It helps pet owners manage pet profiles, organize health information, schedule reminders and access general pet-care educational resources.
 
-\<p align="center">   \<strong>Made with ❤️ for Pet Lovers 🐾\</strong> \</p>
+The project demonstrates the integration of frontend development, backend technologies, cloud database management and user authentication in a practical full-stack web application.
+
+<p align="center">
+  <strong>Made with ❤️ for Pet Lovers 🐾</strong>
+</p>
